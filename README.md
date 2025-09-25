@@ -82,6 +82,3 @@ We apply **Exploratory Data Analysis (EDA)**, **Feature Engineering**, and **Lin
 - Expand dataset for generalization.  
 
 ---
-
-👨‍💻 **Author:** *Your Name*  
-📅 **Year:** 2025
